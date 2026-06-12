@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduHub | Students Learning Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>EduHub Student Portal</h1>
+            <p>Access premium Apna College curated tracks and manage your learning.</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#topics">Syllabus</a>
+        <a href="#videos">Lectures</a>
+        <a href="#signup">Join Platform</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="topics" class="card">
+            <h2>Core Learning Tracks</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Domain</th>
+                            <th>Level</th>
+                            <th>Duration</th>
+                            <th>Key Skills</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Full Stack Web Dev</strong></td>
+                            <td><span class="badge beginner">Beginner</span></td>
+                            <td>6 Weeks</td>
+                            <td>HTML5, CSS3, JS, React</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Data Structures & Algos</strong></td>
+                            <td><span class="badge advanced">Advanced</span></td>
+                            <td>10 Weeks</td>
+                            <td>Trees, Graphs, DP, Java</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Python Bootcamp</strong></td>
+                            <td><span class="badge beginner">Beginner</span></td>
+                            <td>4 Weeks</td>
+                            <td>Syntax, Automation, NumPy</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="videos" class="card">
+            <h2>Curated Video Lectures</h2>
+            <div class="video-grid">
+                <div class="video-card">
+                    <h3>Web Development Complete Course</h3>
+                    <div class="iframe-container">
+                        <iframe src="https://www.youtube.com/embed/tVzUXW6siu0" title="Web Dev" allowfullscreen></iframe>
+                    </div>
+                    <a href="https://www.youtube.com/watch?v=tVzUXW6siu0" target="_blank" class="yt-link">Watch on YouTube ↗</a>
+                </div>
+
+                <div class="video-card">
+                    <h3>Java + DSA Placement Course</h3>
+                    <div class="iframe-container">
+                        <iframe src="https://www.youtube.com/embed/yRpLlJmRo2w" title="Java DSA" allowfullscreen></iframe>
+                    </div>
+                    <a href="https://www.youtube.com/watch?v=yRpLlJmRo2w" target="_blank" class="yt-link">Watch on YouTube ↗</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="signup" class="card">
+            <h2>Create Student Account</h2>
+            <div id="form-message" class="hidden"></div>
+            
+            <form id="registrationForm">
+                <div class="form-group">
+                    <label for="username">Full Name</label>
+                    <input type="text" id="username" placeholder="e.g. Fatma Noor" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="track">Select Track</label>
+                    <select id="track">
+                        <option value="Web Development">Web Development</option>
+                        <option value="DSA with Java">DSA with Java</option>
+                        <option value="Python Bootcamp">Python Bootcamp</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-submit">Register Now</button>
+            </form>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 EduHub Portal. Open Source Project.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
